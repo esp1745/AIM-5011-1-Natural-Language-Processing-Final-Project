@@ -1,0 +1,22 @@
+{
+  "train_shape": [
+    40312,
+    134641
+  ],
+  "val_shape": [
+    5039,
+    134641
+  ],
+  "test_shape": [
+    5040,
+    134641
+  ],
+  "params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_features": 200000
+  }
+}

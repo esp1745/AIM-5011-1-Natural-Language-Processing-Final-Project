@@ -1,0 +1,118 @@
+{
+  "input_path": "/mnt/data/reddit_wsb.csv",
+  "rows_original": 53482,
+  "rows_after_drop_empty_raw": 53482,
+  "rows_after_dedup": 50391,
+  "text_columns_used": [
+    "body",
+    "title"
+  ],
+  "has_sentiment_column": false,
+  "top_common_words": [
+    [
+      "gme",
+      24107
+    ],
+    [
+      "stock",
+      20259
+    ],
+    [
+      "just",
+      18118
+    ],
+    [
+      "market",
+      17726
+    ],
+    [
+      "shares",
+      17191
+    ],
+    [
+      "like",
+      16282
+    ],
+    [
+      "price",
+      15888
+    ],
+    [
+      "buy",
+      15405
+    ],
+    [
+      "short",
+      15024
+    ],
+    [
+      "company",
+      12082
+    ],
+    [
+      "money",
+      11554
+    ],
+    [
+      "don",
+      11549
+    ],
+    [
+      "people",
+      11135
+    ],
+    [
+      "time",
+      10883
+    ],
+    [
+      "going",
+      10868
+    ],
+    [
+      "know",
+      10014
+    ],
+    [
+      "hold",
+      9355
+    ],
+    [
+      "sell",
+      8618
+    ],
+    [
+      "make",
+      8526
+    ],
+    [
+      "think",
+      8353
+    ],
+    [
+      "amc",
+      8162
+    ],
+    [
+      "new",
+      8075
+    ],
+    [
+      "year",
+      8001
+    ],
+    [
+      "robinhood",
+      7873
+    ],
+    [
+      "stocks",
+      7575
+    ]
+  ],
+  "output_csv": "/mnt/data/outputs/clean_eda_wsb_20251209_211134/reddit_wsb_clean_eda.csv",
+  "plots": {
+    "sentiment_distribution": null,
+    "common_words": "/mnt/data/outputs/clean_eda_wsb_20251209_211134/common_words.png"
+  }
+}
