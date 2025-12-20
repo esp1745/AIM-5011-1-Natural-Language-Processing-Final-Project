@@ -72,3 +72,97 @@ This directory includes:
 - Multi-method comparison plots
 
 These files are generated programmatically and are not manually edited.
+
+### **Dependencies**
+This project uses a combination of data science, NLP, and visualization libraries.
+
+#### Core dependencies
+These are required to run the sentiment pipelines, analysis scripts, and dashboard:
+
+- Python 3.10+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- transformers
+- torch
+- plotly
+- streamlit
+
+Install core dependencies using pip:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn transformers torch plotly streamlit
+```
+
+If using conda:
+conda install pandas numpy matplotlib seaborn scikit-learn plotly
+pip install transformers torch streamlit
+
+#### Optional dependencies
+
+These are used for additional sentiment baselines and live dashboard analysis.
+The project will still run without them, but related features will be disabled automatically.
+
+1. vaderSentiment
+
+2. textblob
+
+Install optional dependencies with pip:
+pip install vaderSentiment textblob
+
+### Or with conda:
+conda install -c conda-forge vaderSentiment textblob
+
+### Running the Sentiment Pipeline
+
+- To generate multi-method sentiment labels:
+
+run: 
+
+python src/sentiment/label_sentiment_multi.py
+
+### This produces:
+
+1. outputs/val_with_sentiment_multi.csv
+
+2. outputs/test_with_sentiment_multi.csv
+
+To generate static figures used in the report run:
+ 
+- python src/analysis/plot_sentiment_trends_multi.py
+
+### Figures are saved to:
+
+- outputs/figures_multi/
+
+### Running the Streamlit Dashboard
+
+The interactive dashboard allows exploration of sentiment trends and live text analysis.
+
+From the project root directory, run:
+
+- streamlit run dashboard/app.py
+
+### The dashboard supports:
+
+1. Dataset selection for both validation and test
+
+2. Multi-method sentiment comparison
+
+3. Rolling sentiment trend visualization
+
+4. Live sentiment analysis for user-provided text
+
+### *** If optional dependencies are not installed, the dashboard will automatically disable the corresponding sentiment models without failing. /***
+
+Notes on Reproducibility
+
+1. Transformer models are downloaded automatically on first run
+
+2. Sentiment inference is performed in batches for stability
+
+3. Neutral sentiment is preserved as a first-class category
+
+4. The project is designed to run on CPU, GPU, or Apple Silicon (MPS)
